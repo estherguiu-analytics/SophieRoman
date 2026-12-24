@@ -51,7 +51,7 @@ stated here because the numbers below are meaningless without them, and repeated
 The workbook is read-only source. It is copied out before reading, never opened in place.
 
 ```{r load}
-raw_dir <- file.path("..", "..", "data", "raw")
+raw_dir <- file.path("..", "..", "data", "raw", "study1")
 xl <- list.files(raw_dir, pattern = "\\.xlsx$", full.names = TRUE)
 stopifnot(length(xl) == 1)
 

@@ -45,7 +45,7 @@ listed there too.
 
 ## Settled decisions
 
-- `data/raw/` holds the Excel and the Spanish recount document. Both are client source
+- Each study's raw data has its own subfolder of `data/raw/`. `data/raw/study1/` holds the Excel and the Spanish recount document. Both are client source
   material and are not edited. The recount was not filed in `admin/`, which would separate it
   from the data it recounts.
 - The baseline 0/38 is a fact confirmed by Esther (2026-08-17), not a data column.
