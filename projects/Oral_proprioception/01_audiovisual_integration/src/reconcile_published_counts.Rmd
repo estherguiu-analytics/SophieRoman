@@ -23,7 +23,7 @@ one being chosen -- the disagreements are far more likely to be definitional tha
 # Load
 
 ```{r load}
-raw_dir <- file.path("..", "..", "data", "raw", "study1")
+raw_dir <- file.path("..", "..", "data", "raw")
 xl <- list.files(raw_dir, pattern = "\\.xlsx$", full.names = TRUE)
 stopifnot(length(xl) == 1)
 

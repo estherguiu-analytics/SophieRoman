@@ -1,7 +1,7 @@
 # Oral_proprioception — codes and missing values
 
 Only what the client's workbook does not say. Derived by inspection, 2026-08-10 to 08-17.
-The data are the Excel file in `data/raw/study1/`, sheet `Datos` (row 1 a merged group header, row 2
+The data are the Excel file in `data/raw/`, sheet `Datos` (row 1 a merged group header, row 2
 the column names, then 38 participants).
 
 ## Columns
