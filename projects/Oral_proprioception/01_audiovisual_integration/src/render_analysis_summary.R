@@ -65,7 +65,7 @@ rmarkdown::render(
     # It must go on the format object: output_options is ignored when output_format is an
     # object rather than a format name.
     pandoc_args = c("--metadata",
-                    "title=Statistical analysis for the revision - SophieRoman Study 1")
+                    "title=Statistical analysis for the revision - SophieRoman oral proprioception")
   ),
   output_file = html,
   quiet = TRUE
