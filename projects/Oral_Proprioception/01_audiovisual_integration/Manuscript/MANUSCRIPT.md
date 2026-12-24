@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Project** | SophieRoman / Oral_proprioception |
+| **Project** | SophieRoman / Oral_Proprioception |
 | **Question** | 01_audiovisual_integration |
 | **Plan** | `../ANALYSIS_PLAN.md` (`draft — awaiting agreement`) |
 | **Status** | `under revision` |

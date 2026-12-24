@@ -15,7 +15,7 @@ shared harness lives there, and this folder keeps no `.claude/` settings of its 
 
 | Project | State |
 |---|---|
-| `Oral_proprioception` | `01_audiovisual_integration` is legacy: pre-harness, published, do not modify |
+| `Oral_Proprioception` | `01_audiovisual_integration` is legacy: pre-harness, published, do not modify |
 
 ## Participant data
 

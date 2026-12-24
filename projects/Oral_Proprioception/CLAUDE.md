@@ -1,4 +1,4 @@
-# Oral_proprioception — project context
+# Oral_Proprioception — project context
 
 One study so far (Study1) and one published article:
 
