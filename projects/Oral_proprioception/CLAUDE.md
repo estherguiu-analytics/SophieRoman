@@ -1,7 +1,14 @@
 # Oral_proprioception — project context
 
-One study so far (Study1) and one published manuscript (per Esther, 2026-12-24). The sections
-below describe Study1; its question folder is marked legacy. Does oral proprioceptive stimulation influence visual perception, and
+One study so far (Study1) and one published article:
+
+> Román-Richon, S., Vila-Frigola, A., Nosàs-García, M., Velasco-Torrent, C., Sánchez-Molins,
+> M. and Quercia, P. (2026). Effect of oral proprioceptive stimuli on auditory–visual
+> integration. *Multisensory Research*. Published online 6 November 2026.
+> DOI: 10.1163/22134808-bja10224
+
+The PDF is in `01_audiovisual_integration/Manuscript/published/`. The sections below describe
+Study1; its question folder is marked legacy. Does oral proprioceptive stimulation influence visual perception, and
 can it modulate sound-induced changes in visual perceptual stability?
 
 Co-authors include Agustí Vila-Frigola (whose TFG produced the data), Patrick Quercia (INSERM
