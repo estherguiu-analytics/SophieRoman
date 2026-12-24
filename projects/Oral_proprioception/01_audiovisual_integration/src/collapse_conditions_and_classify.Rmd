@@ -52,7 +52,7 @@ The workbook is read-only source. It is copied out before reading, never opened 
 
 ```{r load}
 raw_dir <- file.path("..", "..", "data", "raw")
-xl <- list.files(raw_dir, pattern = "\\.xlsx$", full.names = TRUE)
+xl <- list.files(raw_dir, pattern = "^01_tfg_agusti_yolanda\\.xlsx$", full.names = TRUE)
 stopifnot(length(xl) == 1)
 
 # The workbook is often open in Excel, and then cannot be read in place by any ordinary

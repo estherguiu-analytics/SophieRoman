@@ -24,7 +24,7 @@ one being chosen -- the disagreements are far more likely to be definitional tha
 
 ```{r load}
 raw_dir <- file.path("..", "..", "data", "raw")
-xl <- list.files(raw_dir, pattern = "\\.xlsx$", full.names = TRUE)
+xl <- list.files(raw_dir, pattern = "^01_tfg_agusti_yolanda\\.xlsx$", full.names = TRUE)
 stopifnot(length(xl) == 1)
 
 # Row 1 of the sheet is a merged group header; row 2 carries the column names.

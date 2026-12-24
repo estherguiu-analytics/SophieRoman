@@ -4,6 +4,13 @@ Only what the client's workbook does not say. Derived by inspection, 2026-08-10 
 The data are the Excel file in `data/raw/`, sheet `Datos` (row 1 a merged group header, row 2
 the column names, then 38 participants).
 
+## Raw files (`data/raw/`)
+
+| File | Added for | Used by |
+|---|---|---|
+| `01_tfg_agusti_yolanda.xlsx` (received as `EXCEL TFG AGUSTÍ PARA YOLANDA.xlsx`) | 01 | 01 |
+| `01_resultados_yolanda.docx` (received as `RESULTADOS YOLANDA. TFG Agustí.docx`) | 01 | 01 |
+
 ## Columns
 
 | Column | Meaning |
