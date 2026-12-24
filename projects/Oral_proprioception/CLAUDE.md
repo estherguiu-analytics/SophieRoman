@@ -1,9 +1,7 @@
-**Legacy, pre-harness. Do not modify.**
-
 # Oral_proprioception — project context
 
-One manuscript, returned from peer review with a major revision when this work stopped
-(recorded 2026-12-24). Does oral proprioceptive stimulation influence visual perception, and
+One study so far (Study1) and one published manuscript (per Esther, 2026-12-24). The sections
+below describe Study1; its question folder is marked legacy. Does oral proprioceptive stimulation influence visual perception, and
 can it modulate sound-induced changes in visual perceptual stability?
 
 Co-authors include Agustí Vila-Frigola (whose TFG produced the data), Patrick Quercia (INSERM
